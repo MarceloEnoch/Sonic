@@ -1,0 +1,9 @@
+﻿cod_categoria,nom_categoria,dsc_categoria,num_ordem,ind_ativo
+1,Visagismo e Consultoria,"Atendimentos personalizados para orientar escolhas de estilo, imagem e visual.",1,true
+2,Cortes e Penteados,"Cortes masculinos, modelagem dos fios e finalização do cabelo.",2,true
+3,Barba e Cuidados,"Serviços de barba, definição de contornos e tratamentos específicos para a região.",3,true
+4,Tratamentos Capilares,"Cuidados com os fios e o couro cabeludo, incluindo hidratação, nutrição e cronogramas.",4,true
+5,Cor e Transformação,"Coloração, pigmentação e procedimentos que modificam a aparência dos fios.",5,true
+6,Acabamentos e Detalhes,"Serviços rápidos para contornos, sobrancelhas e remoção de pelos localizados.",6,true
+7,Combos Essenciais,Combinações objetivas de dois ou três serviços em um único agendamento.,7,true
+8,Combos Completos,"Experiências que reúnem corte, barba e tratamentos ou acabamentos adicionais.",8,true

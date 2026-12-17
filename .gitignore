@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+htmlcov/
+.vscode/
+.idea/
+*.log
