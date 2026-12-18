@@ -1,0 +1,79 @@
+
+1. tipo_contato.csv
+
+chv_tipo_contato,nom_tipo_contato,dsc_tipo_contato,ind_ativo
+1,email,Endereço de e-mail eletrônico,true
+2,telefone,Número de telefone fixo ou celular,true
+3,instagram,Perfil ou arroba no Instagram,true
+4,youtube,Canal ou perfil no YouTube,true
+5,whatsapp,Número de telefone com WhatsApp ativo,true
+
+2. pessoa.csv
+
+chv_pessoa,nom_pessoa,cod_cpf,dta_nascimento,dsc_faixa_etaria,sgl_genero,nom_oauth_provider,cod_oauth_id,ind_ativo,dta_criacao
+1,Felipe Wendell Rocha de Araujo,,,31 a 40 anos,M,,,true,2026-12-18
+
+3. pessoa_contato.csv
+
+chv_pessoa,num_seq_contato,chv_tipo_contato,dsc_contato,dsc_origem,ind_ativo
+1,1,5,5561982209210,instagram bio,true
+1,2,1,felipexwra@gmail.com,receita federal,true
+1,3,2,5561982282815,receita federal,true
+1,4,3,@sonic_barber,instagram oficial,true
+1,5,4,@felipewendell3315,youtube oficial,true
+
+4. organizacao.csv
+
+chv_organizacao,nom_organizacao,ind_ativo,dta_criacao
+1,SB Visage,true,2017-10-20
+
+5. empresa.csv
+
+chv_empresa,chv_organizacao,cod_cnpj,cod_inscricao_estadual,nom_razao_social,cod_cnae,sgl_porte,vlr_capital_social,dsc_regime_tributario,dta_abertura,dta_situacao_cadastral,cod_cep_fiscal,dsc_logradouro_fiscal,nom_bairro_fiscal,nom_cidade_fiscal,sgl_uf_fiscal,ind_ativo
+1,1,28905987000102,0783726500116,SB VISAGE STUDIO LTDA,9602-5/01,EPP,5000.00,Simples Nacional,2017-10-20,2026-06-02,71916500,Avenida Pau Brasil Lote 06 Norte,Aguas Claras,Brasilia,DF,true
+
+5. estabelecimento.csv
+
+chv_estabelecimento,chv_empresa,nom_fantasia,cod_cep,dsc_logradouro,dsc_complemento,nom_bairro,nom_cidade,sgl_uf,cod_fuso_horario,cod_google_maps_cid,dsc_sobre,ind_estacionamento,ind_ativo
+1,1,SB Visage Studio,71916500,Avenida Pau Brasil 10,Edificio E-Business Sala 706,Aguas Claras,Brasilia,DF,America/Sao_Paulo,7115500363217302644,Especializada em visagismo e cuidado masculino e feminino com atendimento personalizado,true,true
+
+regime_contratacao.csv
+
+chv_regime_contratacao,nom_regime_contratacao,dsc_regime_contratacao,ind_exige_cnpj,ind_ativo
+1,Socio Administrador,Proprietario ou socio integrante do quadro societario da empresa,false,true
+2,MEI Salao Parceiro,Profissional parceiro com CNPJ MEI proprio conforme Lei do Salao Parceiro,true,true
+3,PJ Prestador,Profissional que presta servicos atraves de empresa propria ME ou EPP,true,true
+4,Autonomo CPF,Profissional liberal sem CNPJ atuando via CPF e RPA,false,true
+5,CLT,Funcionario contratado com registro fixo em carteira de trabalho,false,true
+6,CLT Intermitente,Funcionario CLT convocado por demanda horas ou dias especificos,false,true
+7,Estagiario ou Aprendiz,Estudante em formacao vinculado por termo de estagio ou aprendizagem,false,true
+8,Sublocacao de Espaco,Profissional independente que aluga cadeira ou sala no estabelecimento,false,true
+
+prestador.csv
+
+chv_prestador,chv_pessoa,nom_prestador,nom_especialidade,dsc_bio_profissional,cod_google_calendar_id,ind_sincroniza_google_agenda,ind_ativo
+1,1,Sonic,Barbeiro Visagista,Campeao Nacional e especialista em visagismo masculino,,false,true
+
+perfil_acesso.csv
+
+chv_perfil_acesso,nom_perfil_acesso,dsc_perfil_acesso,ind_acesso_agenda_propria,ind_acesso_agenda_geral,ind_acesso_financeiro,ind_acesso_bi_proprio,ind_acesso_bi_geral,ind_ativo
+1,diretor_proprietario,Acesso total a agenda financeiro e BI consolidado do escopo vinculado,true,true,true,true,true,true
+2,gerente,Gerencia equipe agendas e BI do escopo sem alterar dados societarios,true,true,true,true,true,true
+3,secretaria,Gerencia agenda de todos os prestadores do escopo sem acesso a financeiro ou BI,false,true,false,false,false,true
+4,prestador_operacional,Atende clientes e visualiza apenas propria agenda e proprio BI,true,false,false,true,false,true
+
+prestador_vinculo.csv
+
+chv_prestador_vinculo,chv_pessoa,chv_prestador,chv_perfil_acesso,chv_regime_contratacao,chv_empresa_prestadora,cod_inscricao_municipal,chv_organizacao,chv_empresa,chv_estabelecimento,ind_realiza_atendimento,num_intervalo_grade_min,num_antecedencia_minima_min,dta_inicio,ind_ativo
+1,1,,1,1,,,1,,,false,,,2017-10-20,true
+2,1,1,4,1,,,,,,1,true,0,0,2017-10-20,true
+
+prestador_horario.csv
+
+chv_prestador_horario,chv_prestador_vinculo,num_dia_semana,hra_inicio,hra_fim,hra_inicio_intervalo,hra_fim_intervalo,ind_ativo
+1,2,2,08:00:00,19:00:00,,,true
+2,2,3,08:00:00,19:00:00,,,true
+3,2,4,08:00:00,19:00:00,,,true
+4,2,5,08:00:00,19:00:00,,,true
+5,2,6,08:00:00,19:00:00,,,true
+
